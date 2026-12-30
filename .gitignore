@@ -1,0 +1,37 @@
+# CMake & Qt Creator build artifacts
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.ninja
+*.o
+*.obj
+
+# Compiled binaries & deployed Qt libraries (distribute via GitHub Releases .zip)
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+
+# Qt Creator user settings
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.pro.user
+*.pro.user.*
+*.qtc/
+
+# Runtime storage, downloads & temporary annotated images
+server_storage/
+downloads_*/
+annotated_*
+
+# Archives & OS metadata
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
+desktop.ini
