@@ -48,7 +48,7 @@
 
 ---
 
-## 原始碼建置與打包（開發者）
+## 原始碼建置與打包
 
 * **環境需求**：Qt 6.12.0（MinGW 64-bit）、CMake 3.16+。
 * **隱藏啟動黑窗**：確認 `CMakeLists.txt` 中 `chat_server` 與 `chat_client` 已設定 `WIN32` / `WIN32_EXECUTABLE TRUE`（MinGW 可搭配 `-mwindows`），並執行 **Clear / Run CMake** 後再以 **Release** 模式重新建置。
